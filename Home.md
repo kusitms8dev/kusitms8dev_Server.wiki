@@ -2,7 +2,7 @@ Welcome to the kusitms8dev_Server wiki!
 
 API 명세서
 
-### BASE URL : 나중에 적어줄게요:)
+### BASE URL : http://3.37.7.7:3000
 
 ## User
 * [`/user/login` - 로그인](로그인)
