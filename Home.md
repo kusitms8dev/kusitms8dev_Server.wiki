@@ -20,3 +20,6 @@ API 명세서
 
 ## Scrap
 * [`/scrap?user={u_idx}` - 스크랩 항목 조회](스크랩항목조회)
+
+## Like
+* [`/like?user={u_idx}` - 공감한 글 조회](공감한글조회)
