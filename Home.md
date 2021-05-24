@@ -11,7 +11,7 @@ API 명세서
 
 ## Board
 * [`/board` - 게시글 작성](게시글작성)
-* [`/board` - 게시판 조회](게시판조회)
+* [`/board?user={u_idx}&category={category}` - 게시판 조회](게시판조회)
 * [`/board/{b_idx}` - 게시글 조회](게시글조회)
 * [`/board/scrap` - 게시글 스크랩 변경](게시글스크랩변경)
 
