@@ -14,9 +14,11 @@ API 명세서
 * [`/board?user={u_idx}&category={category}` - 게시판 조회](게시판조회)
 * [`/board/{b_idx}` - 게시글 조회](게시글조회)
 * [`/board/scrap` - 게시글 스크랩 변경](게시글스크랩변경)
+* [`/board/like` - 게시글 좋아요(공감) 변경](게시글좋아요(공감)변경)
 
 ## Comment
 * [`/comment` - 댓글 작성](댓글작성)
+* [`/comment/like` - 댓글 좋아요(공감) 변경](댓글좋아요(공감)변경)
 
 ## Scrap
 * [`/scrap?user={u_idx}` - 스크랩 항목 조회](스크랩항목조회)
